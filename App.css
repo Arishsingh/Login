@@ -24,7 +24,7 @@ body {
   width: 180%;
   height: 100vh;
   background: #fff;
-  border-radius: 0; /* Full screen box - no rounded corners needed */
+  border-radius: 0;
   overflow: hidden;
 }
 
@@ -47,7 +47,7 @@ body {
 /* Right Side */
 .right {
   flex: 1;
-  background: #ffffff; /* Form side stays white */
+  background: #ffffff;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -61,7 +61,7 @@ body {
   padding: 40px;
   border-radius: 15px;
   text-align: center;
-  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05); /* Slight shadow for form */
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
 }
 
 .logo {
