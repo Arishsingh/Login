@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body, html {
+  width: 75%;
+  height: 90%;
+  background: #f5f7fb;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  width: 180%;
+  height: 100vh;
+  background: #fff;
+  border-radius: 0; /* Full screen box - no rounded corners needed */
+  overflow: hidden;
+}
+
+/* Left Side */
+.left {
+  flex: 1;
+  background: #e8f0fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.left img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+/* Right Side */
+.right {
+  flex: 1;
+  background: #ffffff; /* Form side stays white */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 360px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05); /* Slight shadow for form */
+}
+
+.logo {
+  width: 80px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  background: #fff;
+}
+
+input:focus {
+  border-color: #4460f1;
+}
+
+.login-btn {
+  background: #2e4a7d;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #20355e;
+}
+
+.divider {
+  margin: 20px 0;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.google-btn {
+  width: 100%;
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  padding: 12px;
+  color:#333;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.google-btn img {
+  width: 20px;
+  height: 20px;
+}
+
+.google-btn:hover {
+  background: #f0f0f0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left {
+    display: none;
+  }
+
+  .right {
+    width: 100%;
+    padding: 30px;
+  }
+
+  .login-card {
+    padding: 20px;
+  }
+}
